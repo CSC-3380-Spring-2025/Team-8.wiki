@@ -11,6 +11,7 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
 # Backend Related
 - Authentication tutorial
     - https://youtu.be/kM1fPt1BcLc?si=B19EQE56SrsdBAiH
-
-How to use dotnet:
-https://youtu.be/6YIRKBsRWVI?si=d0qwZ3ZGYOPcDBkL
+- Dotnet Documentation
+    - https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-9.0
+- How to use dotnet:
+    - https://youtu.be/6YIRKBsRWVI?si=d0qwZ3ZGYOPcDBkL
