@@ -11,6 +11,7 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
 # Backend Related
 - Authentication tutorial
     - https://youtu.be/kM1fPt1BcLc?si=B19EQE56SrsdBAiH
+    - https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-9.0&tabs=visual-studio (Really good docs)
 - Dotnet Documentation
     - https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-9.0
 - How to use dotnet:
