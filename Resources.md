@@ -18,3 +18,5 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
     - https://youtu.be/6YIRKBsRWVI?si=d0qwZ3ZGYOPcDBkL
 - Tutorial on making a database entity
     - https://learn.microsoft.com/en-us/training/modules/persist-data-ef-core/3-migrations
+
+API documenation (basics of apis): https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction
