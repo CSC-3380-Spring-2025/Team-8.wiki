@@ -16,3 +16,5 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
     - https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-9.0
 - How to use dotnet:
     - https://youtu.be/6YIRKBsRWVI?si=d0qwZ3ZGYOPcDBkL
+- Tutorial on making a database entity
+    - https://learn.microsoft.com/en-us/training/modules/persist-data-ef-core/3-migrations
