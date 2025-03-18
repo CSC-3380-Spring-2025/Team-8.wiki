@@ -24,3 +24,14 @@ To do work in the backend, it would be nice to know a lot about what HTTP is, he
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview
 
 API documenation (basics of apis): https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction
+
+Relating on how to make a basic CRUD API controller:
+https://www.freecodecamp.org/news/build-crud-operations-with-dotnet-core-handbook/#heading-step-11-create-the-todocontroller-class
+
+Particulary with the link above the useful steps but will have to modified to be catered towards the project will be:
+* Step 5
+* Step 8
+* Step 9
+* Step 10 (maybe)
+* Step 11
+* Step 14 - 19
