@@ -20,4 +20,7 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
 - Tutorial on making a database entity
     - https://learn.microsoft.com/en-us/training/modules/persist-data-ef-core/3-migrations
 
+To do work in the backend, it would be nice to know a lot about what HTTP is, helps a lot understanding the core parts of a website:
+https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview
+
 API documenation (basics of apis): https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction
