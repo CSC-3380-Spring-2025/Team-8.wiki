@@ -12,7 +12,7 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
 - Authentication tutorial
     - https://youtu.be/kM1fPt1BcLc?si=B19EQE56SrsdBAiH
     - https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-9.0&tabs=visual-studio (Really good docs)
-    - https://stackoverflow.com/questions/67310543/how-use-a-jwt-token-to-retrieve-current-user-data-in-net-core-api (EXCELLENT tool on explaining JWT authentication)
+    - https://stackoverflow.com/questions/67310543/how-use-a-jwt-token-to-retrieve-current-user-data-in-net-core-api (EXCELLENT tool on explaining JWT authentication and how to access it within a controller)
 - Dotnet Documentation
     - https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-9.0
 - How to use dotnet:
