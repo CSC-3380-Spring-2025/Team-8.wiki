@@ -20,8 +20,13 @@ https://youtu.be/S7XpTAnSDL4?si=97yMlUm5z0uYpuBT
 - Tutorial on making a database entity
     - https://learn.microsoft.com/en-us/training/modules/persist-data-ef-core/3-migrations
 
+# Making actual API controller (helps with this March 17th week tasks)
+
 To do work in the backend, it would be nice to know a lot about what HTTP is, helps a lot understanding the core parts of a website:
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview
+
+- After learning about HTTP learning about the JWT token will HELP A LOT, provides insight to a later feature of the application where we can use a users token to create tasks only specific to them and security reasons aswell. So basically a user cant make a task or whatever for another user. 
+    - https://jwt.io/introduction
 
 API documenation (basics of apis): https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction
 
@@ -35,3 +40,5 @@ Particulary with the link above the useful steps but will have to modified to be
 * Step 10 (maybe)
 * Step 11
 * Step 14 - 19
+
+Working example of a dotnet api from the microsoft tutorial: https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-9.0&tabs=visual-studio
